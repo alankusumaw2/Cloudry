@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshWash Laundry | Laundry Modern</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">FreshWash<span>.</span></a>
+
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#harga">Harga</a>
+            <a href="#pesan">Pemesanan</a>
+        </nav>
+
+        <a href="#pesan" class="nav-button">Pesan Sekarang</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="tagline">LAUNDRY PRAKTIS & TERPERCAYA</span>
+
+            <h1>Pakaian Bersih,<br>
+                Hidup Lebih <span>Mudah.</span>
+            </h1>
+
+            <p>
+                Nikmati layanan laundry berkualitas.
+                Pakaian bersih, wangi, dan rapi tanpa
+                harus repot mengerjakannya sendiri.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#pesan" class="primary-button">
+                    Pesan Laundry
+                </a>
+
+                <a href="#layanan" class="secondary-button">
+                    Lihat Layanan
+                </a>
+            </div>
+
+            <div class="hero-info">
+                <div>
+                    <strong>Praktis</strong>
+                    <small>Pemesanan mudah</small>
+                </div>
+
+                <div>
+                    <strong>Terpercaya</strong>
+                    <small>Pelayanan terbaik</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=900"
+                alt="Layanan laundry"
+            >
+        </div>
+
+    </section>
+
+    <!-- LAYANAN -->
+    <section class="section" id="layanan">
+
+        <div class="section-heading">
+            <span>LAYANAN KAMI</span>
+            <h2>Solusi Laundry untuk Anda</h2>
+            <p>Pilih layanan sesuai kebutuhan pakaian Anda.</p>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="service-icon">🧺</div>
+                <h3>Cuci Kering</h3>
+                <p>Pakaian dicuci dan dikeringkan dengan baik.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">👕</div>
+                <h3>Cuci Setrika</h3>
+                <p>Pakaian bersih, harum, kering, dan rapi.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✨</div>
+                <h3>Setrika Saja</h3>
+                <p>Membuat pakaian lebih rapi dan siap digunakan.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HARGA -->
+    <section class="section price-section" id="harga">
+
+        <div class="section-heading">
+            <span>DAFTAR HARGA</span>
+            <h2>Harga Transparan</h2>
+            <p>Harga layanan laundry kami.</p>
+        </div>
+
+        <div class="price-container">
+
+            <div class="price-card">
+                <h3>Cuci Kering</h3>
+                <h2>Rp5.000 <small>/kg</small></h2>
+                <p>Cuci dan pengeringan pakaian.</p>
+            </div>
+
+            <div class="price-card featured">
+                <span class="popular">Pilihan Populer</span>
+                <h3>Cuci Setrika</h3>
+                <h2>Rp7.000 <small>/kg</small></h2>
+                <p>Cuci, kering, dan setrika pakaian.</p>
+            </div>
+
+            <div class="price-card">
+                <h3>Setrika Saja</h3>
+                <h2>Rp5.000 <small>/kg</small></h2>
+                <p>Setrika pakaian hingga rapi.</p>
+            </div>
+
+        </div>
+
+        <p class="price-note">
+            *Harga di atas merupakan contoh dan dapat disesuaikan.
+        </p>
+
+    </section>
+
+    <!-- FORM PEMESANAN -->
+    <section class="section booking-section" id="pesan">
+
+        <div class="section-heading">
+            <span>PEMESANAN ONLINE</span>
+            <h2>Pesan Laundry Sekarang</h2>
+            <p>Isi data berikut untuk melakukan pemesanan.</p>
+        </div>
+
+        <div class="booking-box">
+
+            <form id="laundryForm">
+
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input
+                        type="text"
+                        id="nama"
+                        placeholder="Masukkan nama Anda"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="telepon">Nomor WhatsApp</label>
+                    <input
+                        type="tel"
+                        id="telepon"
+                        placeholder="Contoh: 081234567890"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="alamat">Alamat Lengkap</label>
+                    <textarea
+                        id="alamat"
+                        placeholder="Masukkan alamat pengambilan laundry"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="layanan">Jenis Layanan</label>
+
+                        <select id="jenisLayanan" required>
+                            <option value="Cuci Kering" data-price="5000">
+                                Cuci Kering
+                            </option>
+
+                            <option value="Cuci Setrika" data-price="7000">
+                                Cuci Setrika
+                            </option>
+
+                            <option value="Setrika Saja" data-price="5000">
+                                Setrika Saja
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="berat">Berat Laundry (kg)</label>
+
+                        <input
+                            type="number"
+                            id="berat"
+                            min="1"
+                            step="0.5"
+                            value="1"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="catatan">Catatan Tambahan</label>
+
+                    <textarea
+                        id="catatan"
+                        placeholder="Contoh: pakaian dipisahkan berdasarkan warna"
+                    ></textarea>
+                </div>
+
+                <div class="total-box">
+                    <span>Estimasi Total Biaya</span>
+                    <h2 id="totalHarga">Rp7.000</h2>
+                    <small>Biaya akhir dapat berubah setelah penimbangan.</small>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Pesan Melalui WhatsApp
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>FreshWash<span>.</span></h2>
+
+        <p>
+            Solusi laundry praktis untuk pakaian bersih dan wangi.
+        </p>
+
+        <p class="copyright">
+            © 2026 FreshWash Laundry. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
